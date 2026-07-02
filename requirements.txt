@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+llama-index
+llama-index-llms-openai
+llama-index-embeddings-openai
+python-dotenv
+pypdf

@@ -1,0 +1,89 @@
+2026-07-02 21:40:52,993 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 21:40:53,021 INFO {'user': '12345', 'intent': 'GENERAL', 'question': 'How can u help me'}
+2026-07-02 21:40:55,764 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:41:31,731 INFO User=1234567890 Question=How could u help me
+2026-07-03 12:41:34,927 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:41:35,099 INFO Intent=GENERAL
+2026-07-03 12:41:36,951 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:41:36,977 INFO Completed Request
+2026-07-03 12:43:12,182 INFO User=1234567890 Question=Could help me in types policy u have
+2026-07-03 12:43:13,416 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:43:13,423 INFO Intent=DOCUMENT
+2026-07-03 12:43:19,253 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:43:20,580 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:43:23,680 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:43:23,709 INFO Completed Request
+2026-07-03 12:44:32,918 INFO User=1234567890 Question=What is maturity duration mention in policy
+2026-07-03 12:44:34,219 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:44:34,227 INFO Intent=DOCUMENT
+2026-07-03 12:44:34,925 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:44:35,334 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:44:36,480 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:44:36,485 INFO Completed Request
+2026-07-03 12:45:54,631 INFO User=1234567890 Question=Minimum Basic Sum Assured
+2026-07-03 12:45:55,824 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:45:55,830 INFO Intent=DOCUMENT
+2026-07-03 12:45:56,548 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:45:56,949 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:45:58,283 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:45:58,292 INFO Completed Request
+2026-07-03 12:46:56,723 INFO User=1234567890 Question=Basic Sum Assured Range Sum Assured multiple
+2026-07-03 12:46:57,674 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:46:57,676 INFO Intent=DOCUMENT
+2026-07-03 12:46:58,492 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:46:58,902 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:47:00,747 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:47:00,750 INFO Completed Request
+2026-07-03 12:47:09,463 INFO User=1234567890 Question=Basic Sum Assured Range Sum Assured multiple
+2026-07-03 12:47:10,267 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:47:10,271 INFO Intent=DOCUMENT
+2026-07-03 12:47:11,189 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:47:11,538 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:47:12,570 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:47:12,580 INFO Completed Request
+2026-07-03 12:47:49,832 INFO User=1234567890 Question=what is Basic Sum Assured Range
+2026-07-03 12:47:50,716 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:47:50,720 INFO Intent=DOCUMENT
+2026-07-03 12:47:51,331 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:47:51,740 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 12:47:53,173 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 12:47:53,177 INFO Completed Request
+2026-07-03 15:27:47,713 INFO User=1234567890 Question=List of sum assured in policy
+2026-07-03 15:27:49,754 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 15:27:49,778 INFO Intent=DOCUMENT
+2026-07-03 15:27:52,920 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 15:27:53,768 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 15:27:55,522 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 15:27:55,531 INFO Completed Request
+2026-07-03 20:40:09,611 INFO User=12345 Question=how could me help me
+2026-07-03 20:40:11,967 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:40:11,982 INFO Intent=GENERAL
+2026-07-03 20:40:13,861 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:40:13,869 INFO Completed Request
+2026-07-03 20:41:48,842 INFO User=12345 Question=What is LIC Jeevan Labh?
+2026-07-03 20:41:51,497 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:41:51,499 INFO Intent=DOCUMENT
+2026-07-03 20:41:54,766 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 20:41:57,090 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:41:57,952 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 20:41:59,480 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:42:01,680 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:42:01,684 INFO Completed Request
+2026-07-03 20:43:02,693 INFO User=12345 Question=What are the key features of Jeevan Labh?
+2026-07-03 20:43:03,779 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:43:03,785 INFO Intent=DOCUMENT
+2026-07-03 20:43:04,706 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 20:43:06,664 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:43:06,914 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 20:43:08,503 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:43:11,602 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:43:11,608 INFO Completed Request
+2026-07-03 20:44:44,148 INFO User=12345 Question=What is the maximum maturity age?
+2026-07-03 20:44:45,252 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:44:45,262 INFO Intent=DOCUMENT
+2026-07-03 20:44:45,954 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 20:44:48,163 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:44:48,647 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-03 20:44:51,467 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:44:52,632 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-03 20:44:52,636 INFO Completed Request

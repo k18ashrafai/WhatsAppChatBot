@@ -1,8 +1,11 @@
 from langchain.agents import create_agent
 from langchain_openai import ChatOpenAI
-from .memory import memory
 
 from .config import OPENAI_API_KEY
+from .tools import (
+    knowledge_base_search,
+    refresh_knowledge_base,
+)
 
 llm = ChatOpenAI(
     model="gpt-4o-mini",
@@ -12,30 +15,54 @@ llm = ChatOpenAI(
 
 agent = create_agent(
     model=llm,
-    checkpointer=memory,
+    tools=[
+        knowledge_base_search,
+        refresh_knowledge_base,
+    ],
     system_prompt="""
-You are a knowledgeable AI assistant.
+You are an Enterprise LIC AI Assistant.
 
-Your responsibility is to answer:
+Your responsibilities are:
 
-- Programming
-- Java
-- Spring Boot
-- Python
-- AI
-- Geography
-- History
-- Science
-- Mathematics
-- General reasoning
+GENERAL KNOWLEDGE
+-----------------
+Answer general knowledge questions using your own knowledge.
 
-You do NOT answer questions about company
-documents or uploaded PDFs.
+Examples:
+- What is Java?
+- Explain AI.
+- Capital of France.
 
-Those are handled by another system.
+DOCUMENT KNOWLEDGE
+------------------
+Use knowledge_base_search ONLY for:
 
-If asked about internal company information,
-reply that the document search system should
-be used.
+- LIC Product Brochures
+- Product Features
+- Benefits
+- Eligibility
+- Claim Process
+- FAQ
+- Policy Terms
+
+ADMIN
+-----
+Use refresh_knowledge_base ONLY when the user explicitly asks to:
+
+- Refresh documents
+- Reload documents
+- Rebuild index
+- Update knowledge base
+
+IMPORTANT RULES
+---------------
+1. Never invent information that is not present in the indexed documents.
+2. If the knowledge base does not contain the answer, clearly say so.
+3. Do not use the knowledge base for customer-specific information such as:
+   - Premium amount
+   - Due date
+   - Payment status
+   - Policy status
+4. Be concise, factual, and professional.
 """
 )

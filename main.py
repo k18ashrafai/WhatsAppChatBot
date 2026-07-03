@@ -19,8 +19,34 @@ from src.models import (
 
 from src.chat_service import process_message
 
+from src.exception_handler import (
+    AgentException,
+    agent_exception_handler,
+    generic_exception_handler
+)
+
+
+
 app = FastAPI()
 
+app.add_exception_handler(
+    AgentException,
+    agent_exception_handler
+)
+
+app.add_exception_handler(
+    Exception,
+    generic_exception_handler
+)
+
+@app.get("/health")
+def health():
+
+    return {
+        "status": "UP",
+        "application": "Enterprise Agentic RAG",
+        "version": "1.0"
+    }
 
 @app.post("/chat", response_model=ChatResponse)
 def chat(request: ChatRequest):

@@ -18,39 +18,39 @@ router_llm = ChatOpenAI(
 )
 
 
-def classify(question: str) -> Intent:
-    """
-    Determine which processing path the user's
-    question should follow.
-    """
-
-    prompt = f"""
+PROMPT = """
 You are an intent classifier.
 
-Classify the user's question into ONE category.
+Your job is ONLY to classify the user's request.
+
+Return ONLY one word.
 
 GENERAL
+Questions about public knowledge.
+
 Examples:
 - Capital of France
-- Explain Java 21
+- Explain Python
 - What is AI?
-- Difference between REST and GraphQL
+- Explain Java 21
 
 DOCUMENT
+Questions that require searching the indexed LIC documents.
+
 Examples:
-- Leave policy
-- Premium amount
-- Policy number
-- Invoice
-- Employee handbook
-- LIC receipt
-- Renewal premium
-- Company report
-- CGST amount
-- SGST amount
-- Internal document
+- Jeevan Labh
+- Eligibility
+- Claim process
+- Surrender value
+- Loan facility
+- Maturity benefit
+- Riders
+- Policy brochure
+- FAQ
 
 ADMIN
+Administrative operations.
+
 Examples:
 - Refresh documents
 - Reload documents
@@ -60,13 +60,25 @@ Examples:
 Question:
 {question}
 
-Return ONLY one word:
+Return ONLY
 
 GENERAL
 DOCUMENT
 ADMIN
 """
 
-    response = router_llm.invoke(prompt)
 
-    return Intent(response.content.strip())
+def classify(question: str) -> Intent:
+
+    response = router_llm.invoke(
+        PROMPT.format(question=question)
+    )
+
+    intent = response.content.strip().upper()
+
+    try:
+        return Intent(intent)
+
+    except ValueError:
+
+        return Intent.GENERAL

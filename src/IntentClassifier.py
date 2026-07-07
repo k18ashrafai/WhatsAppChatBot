@@ -9,6 +9,7 @@ class Intent(Enum):
     GENERAL = "GENERAL"
     DOCUMENT = "DOCUMENT"
     ADMIN = "ADMIN"
+    COMPARE = "COMPARE"
 
 
 router_llm = ChatOpenAI(
@@ -48,6 +49,22 @@ Examples:
 - Policy brochure
 - FAQ
 
+COMPARE
+
+Questions asking to compare two or more policies.
+
+Examples:
+
+Compare Jeevan Labh and New Endowment.
+
+Which policy is better?
+
+Which policy gives better maturity benefits?
+
+Compare rider benefits.
+
+Compare loan facilities.
+
 ADMIN
 Administrative operations.
 
@@ -64,6 +81,7 @@ Return ONLY
 
 GENERAL
 DOCUMENT
+COMPARE
 ADMIN
 """
 

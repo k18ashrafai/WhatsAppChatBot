@@ -11,10 +11,13 @@ from src.tools import (
 )
 
 from fastapi import FastAPI
+from src.Policy import get_policies
+
+from src.memory import conversation_memory
 
 from src.models import (
     ChatRequest,
-    ChatResponse
+    ChatResponse, PolicyResponse, PolicySelectionRequest
 )
 
 from src.chat_service import process_message
@@ -47,71 +50,52 @@ def health():
         "application": "Enterprise Agentic RAG",
         "version": "1.0"
     }
+@app.get(
+    "/policies",
+    response_model=PolicyResponse
+)
+def policies():
+    return get_policies()
+
+
+@app.post("/selectPolicy")
+def select_policy(request: PolicySelectionRequest):
+
+    conversation_memory[request.policy_id] = {
+        "policy": request.policy_id,
+        "history": []
+
+    }
+    print(conversation_memory)
+
+    return {
+        "status": "Success",
+        "message": f"Policy '{request.policy_id}' selected successfully."
+    }
 
 @app.post("/chat", response_model=ChatResponse)
 def chat(request: ChatRequest):
+    # session = conversation_memory.get(request.policy_id)
+    #
+    # if session is None:
+    #     return ChatResponse(
+    #         reply="Please select a policy first."
+    #     )
+    #
+    selected_policy = request.policy_id
 
+    #selected_policy = conversation_memory.get(request.user_id, {}).get("policy")
+    print("Selected policy", selected_policy)
+
+    if selected_policy:
+        question = f"{selected_policy} {request.message}"
+    else:
+        question = request.message
+    print("Question", question)
+    conversation_memory[request.user_id] = {}
     reply = process_message(
         request.user_id,
-        request.message
+        question
     )
 
     return ChatResponse(reply=reply)
-#
-#
-# while True:
-#
-#     question = input("You: ")
-#
-#     if question.lower() in ["exit", "quit", "bye"]:
-#         print("Goodbye!")
-#         break
-#
-#     intent = classify(question)
-#
-#     print(f"\nIntent : {intent.value}")
-#
-#     if intent == Intent.GENERAL:
-#
-#         response = agent.invoke(
-#             {
-#                 "messages": [
-#                     {
-#                         "role": "user",
-#                         "content": question
-#                     }
-#                 ]
-#             },
-#         config = {
-#             "configurable": {
-#                 "thread_id": "thread1"
-#             }
-#         }
-#         )
-#
-#     elif intent == Intent.DOCUMENT:
-#
-#         response = knowledge_base_search.invoke(
-#             {"query": question}
-#         )
-#
-#         print("\nAssistant:")
-#         print(response)
-#         continue
-#
-#     elif intent == Intent.ADMIN:
-#
-#         response = refresh_knowledge_base.invoke(
-#             {}
-#         )
-#
-#         print("\nAssistant:")
-#         print(response)
-#         continue
-#
-#     print("\nAssistant:")
-#
-#     for msg in reversed(response["messages"]):
-#         if hasattr(msg, "content") and msg.content:
-#             print(msg.content)
-#             break

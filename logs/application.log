@@ -87,3 +87,116 @@
 2026-07-03 20:44:51,467 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
 2026-07-03 20:44:52,632 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
 2026-07-03 20:44:52,636 INFO Completed Request
+2026-07-07 11:30:22,286 INFO User=1234567 Question=Hi how can you help me
+2026-07-07 11:30:25,087 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 11:30:25,148 INFO Intent=GENERAL
+2026-07-07 11:30:26,539 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 11:30:26,554 INFO Completed Request
+2026-07-07 17:00:13,030 INFO User=1234567890 Question=What is the minimum entry age?
+2026-07-07 17:00:16,548 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:00:16,623 INFO Intent=DOCUMENT
+2026-07-07 17:00:17,750 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 17:00:20,250 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:00:20,758 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 17:00:22,289 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:00:24,354 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:00:24,368 INFO Completed Request
+2026-07-07 17:07:02,213 INFO User=1234567890 Question=What is the minimum entry age?
+2026-07-07 17:07:03,269 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:07:03,284 INFO Intent=DOCUMENT
+2026-07-07 17:07:06,601 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 17:07:09,132 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:07:09,485 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 17:07:10,688 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:07:12,406 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:07:12,411 INFO Completed Request
+2026-07-07 17:28:04,599 INFO User=1234567 Question=What is the minimum Basic Sum Assured?
+2026-07-07 17:28:06,271 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:28:06,314 INFO Intent=DOCUMENT
+2026-07-07 17:28:08,043 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 17:28:10,482 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:28:12,095 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 17:28:13,324 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:28:14,674 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 17:28:14,689 INFO Completed Request
+2026-07-07 19:40:18,722 INFO User=1234567890 Question=LIC Jeevan Labh What is the minimum entry age?
+2026-07-07 19:40:21,378 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:40:21,402 INFO Intent=DOCUMENT
+2026-07-07 19:40:24,405 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 19:40:26,786 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:40:27,339 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 19:40:28,955 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:40:30,860 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:40:30,862 INFO Completed Request
+2026-07-07 19:44:35,567 INFO User=1234567890 Question=LIC Jeevan Labh What is the maximum Basic Sum Assured?
+2026-07-07 19:44:36,994 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:44:37,000 INFO Intent=DOCUMENT
+2026-07-07 19:44:38,523 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 19:44:40,841 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:44:41,218 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 19:44:42,286 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:44:44,541 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 19:44:44,547 INFO Completed Request
+2026-07-07 20:14:23,594 INFO User=1234567890 Question=LIC Jeevan Labh What is the maximum Basic Sum Assured?
+2026-07-07 20:14:25,566 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:14:25,592 INFO Intent=DOCUMENT
+2026-07-07 20:14:28,211 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 20:14:30,255 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:14:31,844 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 20:14:33,755 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:14:35,925 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:14:35,927 INFO Completed Request
+2026-07-07 20:15:35,966 INFO User=1234567890 Question=LIC Jeevan Labh Which policy gives better maturity benefits?
+2026-07-07 20:15:37,234 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:15:37,236 INFO Intent=COMPARE
+2026-07-07 20:17:40,534 INFO User=1234567890 Question=LIC Jeevan Labh Which policy gives better maturity benefits?
+2026-07-07 20:17:41,780 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:17:41,802 INFO Intent=COMPARE
+2026-07-07 20:17:43,177 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 20:17:49,806 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:17:49,811 INFO Completed Request
+2026-07-07 20:19:36,874 INFO User=1234567890 Question=LIC Jeevan Labh Which policy gives better maturity benefits?
+2026-07-07 20:19:37,886 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:19:37,906 INFO Intent=COMPARE
+2026-07-07 20:19:39,298 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 20:19:42,429 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 20:19:42,436 INFO Completed Request
+2026-07-07 22:04:56,351 INFO User=1234567890 Question=LIC Jeevan Labh Which policy gives better maturity benefits?
+2026-07-07 22:04:58,703 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:04:58,736 INFO Intent=COMPARE
+2026-07-07 22:05:01,577 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 22:05:12,794 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:05:12,800 INFO Completed Request
+2026-07-07 22:12:59,451 INFO User=1234567890 Question=LIC Jeevan Labh Which policy gives better maturity benefits?
+2026-07-07 22:13:00,964 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:13:00,997 INFO Intent=COMPARE
+2026-07-07 22:13:02,815 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 22:13:06,484 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:13:06,504 INFO Completed Request
+2026-07-07 22:19:23,895 INFO User=1234567890 Question=LIC Jeevan Labh Which policy gives better maturity benefits?
+2026-07-07 22:19:25,477 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:19:25,500 INFO Intent=COMPARE
+2026-07-07 22:19:27,083 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 22:19:32,156 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:19:32,160 INFO Completed Request
+2026-07-07 22:21:52,106 INFO User=1234567890 Question=LIC Jeevan Labh Which policy gives better maturity benefits?
+2026-07-07 22:21:53,821 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:21:53,838 INFO Intent=COMPARE
+2026-07-07 22:21:56,464 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 22:22:00,806 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:22:00,811 INFO Completed Request
+2026-07-07 22:34:16,138 INFO User=1234567890 Question=JEEVAN_LABH What is the minimum entry age?
+2026-07-07 22:34:17,664 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:34:17,695 INFO Intent=DOCUMENT
+2026-07-07 22:34:19,652 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 22:34:22,060 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:34:22,639 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 22:34:24,028 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:34:25,544 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:34:25,551 INFO Completed Request
+2026-07-07 22:35:47,836 INFO User=1234567890 Question=LIC Jeevan Labh Compare the maturity benefits of both policies.
+2026-07-07 22:35:49,363 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:35:49,371 INFO Intent=COMPARE
+2026-07-07 22:35:51,525 INFO HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2026-07-07 22:35:56,392 INFO HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-07 22:35:56,393 INFO Completed Request

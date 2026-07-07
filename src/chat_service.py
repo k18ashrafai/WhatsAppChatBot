@@ -3,7 +3,7 @@ from .IntentClassifier import classify, Intent
 from .agent import agent
 from .tools import (
     knowledge_base_search,
-    refresh_knowledge_base,
+    refresh_knowledge_base, compare_policies,
 )
 from .logger import logger
 
@@ -43,6 +43,8 @@ def process_message(
     # ----------------------------
 
     intent = classify(question)
+
+    print(intent)
 
     logger.info(
         "Intent=%s",
@@ -85,6 +87,14 @@ def process_message(
                 "query": question
             }
 
+        )
+
+    elif intent == Intent.COMPARE:
+
+        answer = compare_policies.invoke(
+            {
+                "query": question
+            }
         )
 
     # ----------------------------

@@ -1,5 +1,6 @@
 from pathlib import Path
 
+from charset_normalizer.cli import query_yes_no
 from langchain.tools import tool
 from langchain_openai import ChatOpenAI
 
@@ -159,3 +160,32 @@ def refresh_knowledge_base() -> str:
     index = rebuild_index()
 
     return "Knowledge Base refreshed successfully."
+
+@tool
+def compare_policies(query: str) -> str:
+    """
+    Compare multiple LIC policies.
+    """
+
+    query_engine = index.as_query_engine(
+        similarity_top_k=10
+    )
+    print(query)
+    response = query_engine.query(
+        f"""
+Compare the policies using ONLY the indexed documents.
+
+
+OUTPUT FORMAT REQUIREMENT:
+- You are strictly FORBIDDEN from using long text paragraphs to show the comparison features.
+- You MUST present the final comparison using a clean Markdown Table.
+- The table must contain policy name as columns.
+- If data for a specific feature is completely missing for a policy in your documents, write 'Data Not Available' in that cell.
+
+Question:
+
+{query}
+"""
+    )
+
+    return str(response)

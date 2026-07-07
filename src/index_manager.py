@@ -109,11 +109,14 @@ def load_or_create_index():
 
                 "category": "LIC",
 
-                "document_type": "Product Document"
+                "document_type": "Brochere",
 
-            }
+               "language":"English",
 
-        )                           # <<<<<< CHANGE
+                "verion": "20226",
+           }
+
+        )
 
     # ----------------------------------------------
     # Build Vector Index
